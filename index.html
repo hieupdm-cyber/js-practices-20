@@ -3,13 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Website</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Month Calculator</title>
   <script defer src="app.js"></script>
 </head>
 <body>
-  <header><h1>Welcome</h1></header>
-  <main><p>Page content</p></main>
-  <footer>Copyright &copy; 2026 My Website. All rights reserved.</footer>
+  <header><h1>Kiểm tra số ngày trong tháng</h1></header>
+  <main>
+    <form action="#" method="get" id="form">
+      <input type="number" placeholder="Nhập tháng" id="month">
+      <input type="submit" value="Check">
+    </form>
+    <p>Đây là chỗ hiển thị kết quả</p>
+    <p id="result"></p>
+  </main>
+  <footer>Copyright &copy; 2026 Month Calculator. All rights reserved.</footer>
 </body>
 </html>
